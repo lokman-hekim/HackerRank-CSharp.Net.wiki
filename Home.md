@@ -1,3 +1,8 @@
-Welcome to the HackerRank wiki!
+## Algorith Problems
+Welcome to the my HackerRank solutions wiki!
 
-In this repo i add my HackerRank algorithm solutions. So you will be able to examine the solving way of problems.
+In this repo i add my HackerRank algorithm solutions in C#.net Language.Maybe later, i will add Java solutions also.  
+So you will be able to examine the solving way of problems.
+
+### Warm-up Challenges  
+* [Sales By Match](https://github.com/lokman-hekim/HackerRank/wiki/Sales-By-Match)
