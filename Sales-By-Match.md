@@ -47,7 +47,7 @@ The second line contains _n_ space-separated integers, _ar[i]_ , the colors of t
 
 There are three pairs of socks.
 
-**Solution**  
+**My Solution**  
 
-[Github - Sales By Match](https://github.com/lokman-hekim/HackerRank/tree/master/SalesByMatch)
+[C#.Net- Sales By Match - on Github Repo](https://github.com/lokman-hekim/HackerRank/tree/master/SalesByMatch)
 
