@@ -6,3 +6,4 @@ So you will be able to examine the solving way of problems.
 
 ### Warm-up Challenges  
 * [Sales By Match](https://github.com/lokman-hekim/HackerRank/wiki/Sales-By-Match)
+* [Counting Valley](https://github.com/lokman-hekim/HackerRank/wiki/Counting-Valley)
