@@ -67,3 +67,7 @@ The only thundercloud to avoid is _c[4]_. The game can be won in _3_ jumps:
     0 > 2 > 3 > 5  
     1:pass
     4:thunderhead
+
+**My Solution**  
+
+[C#.Net- Jumping On The Clouds - on Github Repo](https://github.com/lokman-hekim/HackerRank/tree/master/JumpingOnTheClouds)
