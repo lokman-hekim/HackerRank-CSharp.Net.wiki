@@ -8,3 +8,4 @@ So you will be able to examine the solving way of problems.
 * [Sales By Match](https://github.com/lokman-hekim/HackerRank/wiki/Sales-By-Match)
 * [Counting Valley](https://github.com/lokman-hekim/HackerRank/wiki/Counting-Valley)
 * [Jumping On The Clouds](https://github.com/lokman-hekim/HackerRank/wiki/Jumping-on-the-Clouds)
+* [Repeated String](https://github.com/lokman-hekim/HackerRank/wiki/Repeated-String)
