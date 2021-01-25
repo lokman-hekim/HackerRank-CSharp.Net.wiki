@@ -1,9 +1,11 @@
 ## Problem
 There is a string, _s_ , of lowercase English letters that is repeated infinitely many times. Given an integer, _n_  , find and print the number of letter a's in the first _n_ letters of the infinite string.
 
-**Example**
+**Example**  
+
     s = 'abcac'  
-    n = 10
+    n = 10  
+
 The substring we consider is _abcacabcac_, the first _10_ characters of the infinite string. There are _4_ occurrences of a in the substring.
 
 **Function Description**
@@ -21,17 +23,17 @@ repeatedString has the following parameter(s):
 
 **Input Format**
 
-The first line contains a single string,
+The first line contains a single string,_s_
 .
-The second line contains an integer,
+The second line contains an integer,_n_
 
 .
 
 **Constraints**
 
-For of the test cases,
-
-    .
+    * 1 <= |s| <= 100
+    * 1 <= n <= 10^12
+    * For 25% of the test cases, n <= 10^6.
 
 **Sample Input**
 
