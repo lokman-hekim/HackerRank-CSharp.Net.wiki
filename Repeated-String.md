@@ -13,9 +13,8 @@ The substring we consider is _abcacabcac_, the first _10_ characters of the infi
 Complete the repeatedString function in the editor below.
 
 repeatedString has the following parameter(s):
-
-    s: a string to repeat
-    n: the number of characters to consider
+* s: a string to repeat
+* n: the number of characters to consider
 
 **Returns**
 
@@ -23,8 +22,8 @@ repeatedString has the following parameter(s):
 
 **Input Format**
 
-The first line contains a single string,_s_ .  
-The second line contains an integer,_n_.  
+    The first line contains a single string,_s_ .  
+    The second line contains an integer,_n_.  
 
 **Constraints**
 
@@ -62,5 +61,5 @@ Because all of the first _n = 1000000000000_ letters of the infinite string are 
 
 **My Solution**
 
-[C#.Net- Repeated String - on Github Repo](https://github.com/lokman-hekim/HackerRank/tree/master/RepeatedString)
+[C#.Net- Repeated String - on Github Repo](https://github.com/lokman-hekim/HackerRank/tree/master/RepeatedString)  
 [C#.Net - Unit Test Project](https://github.com/lokman-hekim/HackerRank/blob/master/TestProject/UTRepeatedString.cs)
