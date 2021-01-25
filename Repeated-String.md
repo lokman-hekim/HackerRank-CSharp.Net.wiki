@@ -23,11 +23,8 @@ repeatedString has the following parameter(s):
 
 **Input Format**
 
-The first line contains a single string,_s_
-.
-The second line contains an integer,_n_
-
-.
+The first line contains a single string,_s_ .  
+The second line contains an integer,_n_.  
 
 **Constraints**
 
@@ -48,10 +45,7 @@ The second line contains an integer,_n_
 
 **Explanation 0**  
 
-The first
-letters of the infinite string are abaabaabaa. Because there are a's, we return
-
-.
+The first _n = 10_ letters of the infinite string are abaabaabaa. Because there are _7_ a's, we return _7_.
 
 **Sample Input 1**
 
@@ -62,6 +56,6 @@ letters of the infinite string are abaabaabaa. Because there are a's, we return
 
     1000000000000
 
-**Explanation 1**
-Because all of the first
-letters of the infinite string are a, we return . 
+**Explanation 1**  
+
+Because all of the first _n = 1000000000000_ letters of the infinite string are a, we return _1000000000000_. 
