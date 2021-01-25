@@ -63,3 +63,4 @@ Because all of the first _n = 1000000000000_ letters of the infinite string are 
 **My Solution**
 
 [C#.Net- Repeated String - on Github Repo](https://github.com/lokman-hekim/HackerRank/tree/master/RepeatedString)
+[C#.Net - Unit Test Project](https://github.com/lokman-hekim/HackerRank/blob/master/TestProject/UTRepeatedString.cs)
