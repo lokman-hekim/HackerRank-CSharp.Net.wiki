@@ -28,11 +28,11 @@ The second line contains an integer,_n_.
 
 **Constraints**
 
-    * 1 <= |s| <= 100
-    * 1 <= n <= 10^12
-    * For 25% of the test cases, n <= 10^6.
+    1 <= |s| <= 100
+    1 <= n <= 10^12
+    For 25% of the test cases, n <= 10^6.
 
-**Sample Input**
+### Sample Input
 
 **Sample Input 0**
 
@@ -59,3 +59,7 @@ The first _n = 10_ letters of the infinite string are abaabaabaa. Because there 
 **Explanation 1**  
 
 Because all of the first _n = 1000000000000_ letters of the infinite string are a, we return _1000000000000_. 
+
+**My Solution**
+
+[C#.Net- Repeated String - on Github Repo](https://github.com/lokman-hekim/HackerRank/tree/master/RepeatedString)
