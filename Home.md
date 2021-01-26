@@ -10,7 +10,7 @@ So you will be able to examine the solving way of problems.
 * [Jumping On The Clouds](https://github.com/lokman-hekim/HackerRank/wiki/Jumping-on-the-Clouds)
 * [Repeated String](https://github.com/lokman-hekim/HackerRank/wiki/Repeated-String)  
 ### Arrays  
-* [2D Array - DS](https://github.com/lokman-hekim/HackerRank/tree/master/2DArrayDS)
+* [2D Array - DS](https://github.com/lokman-hekim/HackerRank/wiki/2D-Array---DS)
 * [Arrays:Left Rotation](https://github.com/lokman-hekim/HackerRank/wiki)
 ### Unit Tests
 * [All Unit Tests of Algorithms](https://github.com/lokman-hekim/HackerRank/tree/master/TestProject)
