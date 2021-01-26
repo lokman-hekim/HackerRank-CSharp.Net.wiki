@@ -9,4 +9,8 @@ So you will be able to examine the solving way of problems.
 * [Counting Valley](https://github.com/lokman-hekim/HackerRank/wiki/Counting-Valley)
 * [Jumping On The Clouds](https://github.com/lokman-hekim/HackerRank/wiki/Jumping-on-the-Clouds)
 * [Repeated String](https://github.com/lokman-hekim/HackerRank/wiki/Repeated-String)  
-* [Unit Tests of Algorithm](https://github.com/lokman-hekim/HackerRank/tree/master/TestProject)
+### Arrays  
+* [2D Array - DS](https://github.com/lokman-hekim/HackerRank/wiki)
+* [Arrays:Left Rotation](https://github.com/lokman-hekim/HackerRank/wiki)
+### Unit Tests
+* [All Unit Tests of Algorithms](https://github.com/lokman-hekim/HackerRank/tree/master/TestProject)
