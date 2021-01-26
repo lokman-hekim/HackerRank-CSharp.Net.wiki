@@ -11,6 +11,6 @@ So you will be able to examine the solving way of problems.
 * [Repeated String](https://github.com/lokman-hekim/HackerRank/wiki/Repeated-String)  
 ### Arrays  
 * [2D Array - DS](https://github.com/lokman-hekim/HackerRank/wiki/2D-Array---DS)
-* [Arrays:Left Rotation](https://github.com/lokman-hekim/HackerRank/wiki)
+* [Arrays:Left Rotation](https://github.com/lokman-hekim/HackerRank/wiki/Arrays:-Left-Rotation)
 ### Unit Tests
 * [All Unit Tests of Algorithms](https://github.com/lokman-hekim/HackerRank/tree/master/TestProject)
