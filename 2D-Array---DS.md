@@ -58,7 +58,10 @@ hourglassSum has the following parameter(s):
 
 Each of the _6_ lines of inputs _arr[i]_ contains _6_ space-separated integers _arr[i][j]_.
 
-**Constraints**
+**Constraints**  
+
+* -9 <= arr[i][j] <= 9  
+*  0 <= i,j <= 9 
 
 **Output Format**
 
@@ -75,7 +78,7 @@ Print the largest (maximum) hourglass sum found in _arr_.
 
 **Sample Output**
 
-19
+    19
 
 **Explanation**
 
