@@ -76,3 +76,9 @@ So the final state is  after three bribing operations.
 **Test Case 2**
 
 No person can bribe more than two people, yet it appears person  has done so. It is not possible to achieve the input state.
+
+
+**My Solution**
+
+[C#.Net- New Year Chaos - on Github Repo](https://github.com/lokman-hekim/HackerRank/tree/master/NewYearChaos)  
+[C#.Net - Unit Test Project](https://github.com/lokman-hekim/HackerRank/blob/master/TestProject/UTNewYearChaos.cs)
