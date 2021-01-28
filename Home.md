@@ -12,5 +12,6 @@ So you will be able to examine the solving way of problems.
 ### Arrays  
 * [2D Array - DS](https://github.com/lokman-hekim/HackerRank/wiki/2D-Array---DS)
 * [Arrays:Left Rotation](https://github.com/lokman-hekim/HackerRank/wiki/Arrays:-Left-Rotation)
+* [New Year Chaos](https://github.com/lokman-hekim/HackerRank/wiki/New-Year-Chaos)
 ### Unit Tests
 * [All Unit Tests of Algorithms](https://github.com/lokman-hekim/HackerRank/tree/master/TestProject)
