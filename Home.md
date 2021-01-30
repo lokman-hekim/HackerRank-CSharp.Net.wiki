@@ -1,7 +1,7 @@
 ## Algorith Problems
 Welcome to the my HackerRank solutions wiki!
 
-In this repo i add my HackerRank algorithm solutions in C#.net Language.You can look Java solutions also.  
+In this repo i add my HackerRank algorithm solutions in C#.net Language.You can look [Java](https://github.com/lokman-hekim/HackerRank-Java/wiki)solutions also.  
 So you will be able to examine the solving way of problems.
 
 ### Warm-up Challenges  
