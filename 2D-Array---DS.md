@@ -95,5 +95,5 @@ The hourglass with the maximum sum (_19_) is:
 
 **My Solution**  
 
-[C#.Net- 2D Array - DS - on Github Repo](https://github.com/lokman-hekim/HackerRank/tree/master/2DArrayDS)
+[C#.Net- 2D Array - DS - on Github Repo](https://github.com/lokman-hekim/HackerRank-CSharp.Net/tree/master/SalesByMatch)
 
