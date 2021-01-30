@@ -13,5 +13,7 @@ So you will be able to examine the solving way of problems.
 * [2D Array - DS](https://github.com/lokman-hekim/HackerRank/wiki/2D-Array---DS)
 * [Arrays:Left Rotation](https://github.com/lokman-hekim/HackerRank/wiki/Arrays:-Left-Rotation)
 * [New Year Chaos](https://github.com/lokman-hekim/HackerRank/wiki/New-Year-Chaos)
+* [Minimum Swaps](https://github.com/lokman-hekim/HackerRank-CSharp.Net/wiki/Minimum-Swaps)
+* [Array Manipulation](https://github.com/lokman-hekim/HackerRank-CSharp.Net/wiki/Array-Manipulation)
 ### Unit Tests
 * [All Unit Tests of Algorithms](https://github.com/lokman-hekim/HackerRank/tree/master/TestProject)
