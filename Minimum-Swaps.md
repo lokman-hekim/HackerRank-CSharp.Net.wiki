@@ -92,4 +92,5 @@ So, we need a minimum of _3_ swaps to sort the array in ascending order.
 
 **My Solution**
 
-[C#.Net- Minimum Swaps - on Github Repo](https://github.com/lokman-hekim/HackerRank-CSharp.Net/tree/main/MinimumSwaps)  
+[C#.Net- Minimum Swaps - on Github Repo](https://github.com/lokman-hekim/HackerRank-CSharp.Net/tree/master/MinimumSwaps2)  
+[C#.Net - Unit Test Project](https://github.com/lokman-hekim/HackerRank-CSharp.Net/blob/master/TestProject/UTMinimumSwaps2.cs)
