@@ -15,7 +15,7 @@ So you will be able to examine the solving way of problems.
 * [New Year Chaos](https://github.com/lokman-hekim/HackerRank-CSharp.Net/wiki/New-Year-Chaos)
 * [Minimum Swaps](https://github.com/lokman-hekim/HackerRank-CSharp.Net/wiki/Minimum-Swaps)
 * [Array Manipulation](https://github.com/lokman-hekim/HackerRank-CSharp.Net/wiki/Array-Manipulation)  
-###Dictionaries and Hashmaps
+### Dictionaries and Hashmaps
 * [Hash Tables: Ransom Note](https://github.com/lokman-hekim/HackerRank-CSharp.Net/wiki/Hash-Tables:-Ransom-Note)
 ### Unit Tests
 * [All Unit Tests of Algorithms](https://github.com/lokman-hekim/HackerRank-CSharp.Net/tree/master/TestProject)
