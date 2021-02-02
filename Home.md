@@ -17,6 +17,6 @@ So you will be able to examine the solving way of problems.
 * [Array Manipulation](https://github.com/lokman-hekim/HackerRank-CSharp.Net/wiki/Array-Manipulation)  
 ### Dictionaries and Hashmaps
 * [Hash Tables: Ransom Note](https://github.com/lokman-hekim/HackerRank-CSharp.Net/wiki/Hash-Tables:-Ransom-Note)
-* [Two Strings] (https://github.com/lokman-hekim/HackerRank-CSharp.Net/wiki/Two-Strings)
+* [Two Strings](https://github.com/lokman-hekim/HackerRank-CSharp.Net/wiki/Two-Strings)
 ### Unit Tests
 * [All Unit Tests of Algorithms](https://github.com/lokman-hekim/HackerRank-CSharp.Net/tree/master/TestProject)
