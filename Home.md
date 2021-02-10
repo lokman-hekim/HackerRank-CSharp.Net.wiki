@@ -19,6 +19,6 @@ So you will be able to examine the solving way of problems.
 * [Hash Tables: Ransom Note](https://github.com/lokman-hekim/HackerRank-CSharp.Net/wiki/Hash-Tables:-Ransom-Note)
 * [Two Strings](https://github.com/lokman-hekim/HackerRank-CSharp.Net/wiki/Two-Strings)
 ### Strings
-[Game Of Thrones 1](https://github.com/lokman-hekim/HackerRank-CSharp.Net/wiki/Game-of-Thrones---I)
+* [Game Of Thrones 1](https://github.com/lokman-hekim/HackerRank-CSharp.Net/wiki/Game-of-Thrones---I)
 ### Unit Tests
 * [All Unit Tests of Algorithms](https://github.com/lokman-hekim/HackerRank-CSharp.Net/tree/master/TestProject)
